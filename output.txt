@@ -1,0 +1,7 @@
+direct x-space c0,c2 and critical lambda 159/8 311/8 629/12
+harmonics, invariant masses, signed Jacobians and envelope derivative passed
+stationary k squared [5.0564007543536448252 +/- 4.37e-20] universal envelope [137.11635162990590396 +/- 7.09e-19]
+uniform benchmark lower [29.202041855286 +/- 1.12e-13] upper [29.211096311658 +/- 7.41e-14]
+10 negative checks passed
+independent envelope 137.11635162990592
+outgoing ratio at 48, 96, 192, 384 nodes [np.float64(29.206568828383016), np.float64(29.20656875210643), np.float64(29.206568749657727), np.float64(29.206568749581738)]
